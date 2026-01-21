@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Drum Kit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Drum Rolls Please !!!</h1>
+
+  <div class="drum-container">
+    <div class="drum" data-sound="crash">
+      <img src="crash.png" alt="Crash">
+    </div>
+
+    <div class="drum" data-sound="kick">
+      <img src="kick.png" alt="Kick">
+    </div>
+
+    <div class="drum" data-sound="snare">
+      <img src="snare.png" alt="Snare">
+    </div>
+
+    <div class="drum" data-sound="tom">
+      <img src="tom.png" alt="Tom">
+    </div>
+  </div>
+
+  <audio id="crash" src="crash.mp3"></audio>
+  <audio id="kick" src="kick.mp3"></audio>
+  <audio id="snare" src="snare.mp3"></audio>
+  <audio id="tom" src="tom.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
