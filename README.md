@@ -1,0 +1,1 @@
+Interactive Drum Kit is a web-based music project that allows users to play drum sounds by simply hovering their mouse over different drum instruments displayed on the screen. Each instrument is associated with a unique audio sound, creating an engaging and interactive musical experience.
